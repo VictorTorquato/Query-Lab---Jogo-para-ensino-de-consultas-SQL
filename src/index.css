@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ufop-red-header: #8B1E2F;
+    --ufop-red-accent: #9E1B32;
+    --ufop-secondary: #8B1E2F;
+    --ufop-secondary-light: #A32035;
+    --ufop-bg-darkest: #1A1A1A;
+    --ufop-bg-main: #242424;
+    --ufop-bg-panel: #2C2C2C;
+    --ufop-bg-card: #333333;
+    --ufop-bg-input: #1C1C1C;
+    --ufop-border: #424242;
+    --ufop-border-light: #525252;
+  }
+
+  body {
+    background-color: #242424;
+    color: #F5F5F5;
+    overflow: hidden;
+    user-select: none;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'Fira Code', monospace;
+  }
+}
+
+/* barras de rolagem */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1C1C1C; }
+::-webkit-scrollbar-thumb { background: #444444; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #8B1E2F; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}
