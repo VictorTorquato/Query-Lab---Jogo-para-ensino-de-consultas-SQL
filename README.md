@@ -2,7 +2,7 @@
 
 Jogo educacional para aprender consultas SQL montando blocos na tela, sem precisar digitar a consulta. Desenvolvido como Trabalho de Conclusão de Curso em Sistemas de Informação (UFOP).
 
-Feito com React, TypeScript, Vite, Tailwind e sql.js. As consultas rodam direto no navegador.
+Feito com React, TypeScript, Vite, Tailwind e sql.js.
 
 ## Como rodar
 
