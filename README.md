@@ -1,4 +1,4 @@
-# Jogo de consultas SQL com blocos
+# Jogo para ensino de consultas SQL com blocos visuais
 
 Jogo educacional para aprender consultas SQL montando blocos na tela, sem precisar digitar a consulta. Desenvolvido como Trabalho de Conclusão de Curso em Sistemas de Informação (UFOP).
 
